@@ -1,0 +1,90 @@
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+.header{
+    color:yellow;
+    font-size: large;
+    align-items: center;
+    
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    
+    background-color: aquamarine;
+    padding:15px;
+
+}
+nav h1{
+    color: aqua;
+    font-size:larger;
+    margin:0;
+}
+nav ul{
+    list-style:none;
+display: flex;
+    gap:20px;
+    padding:0;
+    margin:0;
+
+}
+nav ul li a{
+    color:blue;
+    font-weight:bold;
+    
+}
+nav a:hover{
+    color: aliceblue;
+}
+footer{
+    padding:15px;
+    background-color: aqua;
+    align-items: center;
+
+}
+
+.on {
+    display: flex;
+    flex-wrap: wrap; /* Allow wrapping to new lines on smaller screens */
+    gap: 20px; /* Space between the containers */
+    padding: 20px; /* Optional padding around the section */
+    background-color: #f0f0f0; /* Optional background color */
+  }
+  
+  /* Style each container for a card-like appearance */
+  .container {
+    flex: 1 1 200px; /* Grow and shrink, with a base width of 200px */
+    background-color: #fff; /* White background for containers */
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    border-radius: 8px; /* Rounded corners */
+    display: flex;
+    flex-direction: column; /* Stack h1 and p vertically */
+    align-items: center; /* Center content horizontally */
+    text-align: center; /* Center text inside */
+  }
+  
+h1{
+    text-align: center;
+}
+.ola{
+    padding:15px 15px;
+    background-color: antiquewhite;
+    align-items:center;
+    display: block;
+    background-color:yellow;
+    text-align: center;
+    border-radius: 8pxS;
+    margin: 25px 25px;;
+    
+
+}
+.on{
+    display: flex;
+    justify-content: space-between;
+    background-color:black;
+    gap: 100px;
+}
+
